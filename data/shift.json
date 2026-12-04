@@ -1,0 +1,253 @@
+{
+  "observations": [
+    {
+      "reference": 6,
+      "arrival": 7,
+      "device": "clock",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "sync",
+      "tick": 8,
+      "values": [
+        81,
+        65533,
+        732,
+        1,
+        1,
+        4
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 11,
+      "arrival": 12,
+      "device": "bridge",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "wave",
+      "tick": 65531,
+      "values": [
+        65533,
+        11,
+        17,
+        -2,
+        -10,
+        0,
+        1
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 15,
+      "arrival": 16,
+      "device": "buoy",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "wave",
+      "tick": 8,
+      "values": [
+        732,
+        12,
+        16,
+        -3,
+        -11,
+        150,
+        88,
+        8
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 19,
+      "arrival": 21,
+      "device": "bridge",
+      "boot": 1,
+      "sequence": 2,
+      "channel": "wave",
+      "tick": 3,
+      "values": [
+        65534,
+        14,
+        16,
+        2,
+        -4,
+        0,
+        1
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 24,
+      "arrival": 25,
+      "device": "listen",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "receive",
+      "tick": 35,
+      "values": [
+        71,
+        7,
+        1,
+        65533,
+        65534,
+        1
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 37,
+      "arrival": 37,
+      "device": "bridge",
+      "boot": 1,
+      "sequence": 3,
+      "channel": "wave",
+      "tick": 21,
+      "values": [
+        0,
+        15,
+        12,
+        -4,
+        -9,
+        0,
+        1
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 46,
+      "arrival": 48,
+      "device": "buoy",
+      "boot": 1,
+      "sequence": 2,
+      "channel": "wave",
+      "tick": 39,
+      "values": [
+        733,
+        14,
+        17,
+        2,
+        -5,
+        220,
+        109,
+        8
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 53,
+      "arrival": 55,
+      "device": "clock",
+      "boot": 1,
+      "sequence": 2,
+      "channel": "sync",
+      "tick": 55,
+      "values": [
+        82,
+        1,
+        735,
+        2,
+        3,
+        8
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 58,
+      "arrival": 58,
+      "device": "buoy",
+      "boot": 1,
+      "sequence": 3,
+      "channel": "wave",
+      "tick": 51,
+      "values": [
+        735,
+        15,
+        13,
+        -3,
+        -9,
+        172,
+        103,
+        9
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 70,
+      "arrival": 71,
+      "device": "bridge",
+      "boot": 1,
+      "sequence": 4,
+      "channel": "wave",
+      "tick": 54,
+      "values": [
+        1,
+        13,
+        10,
+        -1,
+        -7,
+        1,
+        1
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 11,
+      "arrival": 80,
+      "device": "bridge",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "wave",
+      "tick": 65531,
+      "values": [
+        65533,
+        11,
+        17,
+        -2,
+        -10,
+        0,
+        1
+      ],
+      "gateway": "aux"
+    }
+  ],
+  "requests": [
+    {
+      "id": "class-morning",
+      "at": 14,
+      "number": 71,
+      "kind": "coherent",
+      "startBlock": 65533,
+      "until": 78,
+      "gapMs": 18
+    },
+    {
+      "id": "bridge-class",
+      "at": 34,
+      "number": 72,
+      "kind": "coherent",
+      "bearing": [
+        37,
+        46
+      ],
+      "until": 89
+    },
+    {
+      "id": "boardwalk-listen",
+      "at": 41,
+      "number": 73,
+      "kind": "mix",
+      "until": 90
+    },
+    {
+      "id": "new-shore",
+      "at": 73,
+      "number": 74,
+      "kind": "coherent",
+      "bearing": [
+        78,
+        97
+      ],
+      "until": 111
+    }
+  ]
+}
