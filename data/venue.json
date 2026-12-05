@@ -26,18 +26,24 @@
       0.71
     ],
     "clockSyncErrorMs": 9,
+    "cadenceSeconds": {
+      "bridge": 12,
+      "buoy": 16
+    },
     "sources": {
       "bridge": {
         "bearing": [
           25,
           95
-        ]
+        ],
+        "pier": "bridge"
       },
       "buoy": {
         "bearing": [
           71,
           160
-        ]
+        ],
+        "pier": "buoy-a"
       }
     },
     "movement": [

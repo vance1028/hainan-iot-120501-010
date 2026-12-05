@@ -1,0 +1,136 @@
+{
+  "venue": {
+    "piers": {
+      "bridge": [
+        0,
+        0
+      ],
+      "buoy-b": [
+        9,
+        4
+      ],
+      "store": [
+        30,
+        6
+      ]
+    },
+    "spool": {
+      "bridge": {
+        "slots": 4,
+        "maxProtected": 2,
+        "blockSize": 4
+      }
+    },
+    "propagationMsPerMeter": [
+      0.5,
+      0.58
+    ],
+    "clockSyncErrorMs": 6,
+    "cadenceSeconds": {
+      "bridge": 5,
+      "buoy": 7
+    },
+    "sources": {
+      "bridge": {
+        "bearing": [
+          10,
+          60
+        ],
+        "pier": "bridge"
+      },
+      "buoy": {
+        "bearing": [
+          55,
+          140
+        ],
+        "pier": "buoy-b"
+      }
+    },
+    "movement": []
+  },
+  "devices": [
+    {
+      "id": "bridge",
+      "wire": "udp",
+      "channel": "wave",
+      "width": 7,
+      "writable": true,
+      "fields": "块号, 样点一, 样点二, 样点三, 样点四, 已锁位, 缓冲代",
+      "idle": [
+        99,
+        8,
+        9,
+        -1,
+        -3,
+        0,
+        1
+      ],
+      "clock": {
+        "offset": 65500,
+        "errorSeconds": 2
+      }
+    },
+    {
+      "id": "buoy",
+      "wire": "http",
+      "channel": "wave",
+      "width": 8,
+      "writable": false,
+      "fields": "块号, 样点一, 样点二, 样点三, 样点四, 距离分米, 航向度, 采集段",
+      "idle": [
+        300,
+        7,
+        9,
+        -2,
+        -4,
+        90,
+        60,
+        1
+      ],
+      "clock": {
+        "offset": 65510,
+        "errorSeconds": 3
+      }
+    },
+    {
+      "id": "clock",
+      "wire": "http",
+      "channel": "sync",
+      "width": 6,
+      "writable": false,
+      "fields": "触发号, 桥端计数, 浮标计数, 方向, 风噪下, 风噪上",
+      "idle": [
+        1,
+        99,
+        300,
+        1,
+        0,
+        2
+      ],
+      "clock": {
+        "offset": 2,
+        "errorSeconds": 2
+      }
+    },
+    {
+      "id": "listen",
+      "wire": "http",
+      "channel": "receive",
+      "width": 6,
+      "writable": true,
+      "fields": "观测号, 声段号, 方向, 开始块, 结束块, 已播标记",
+      "idle": [
+        81,
+        1,
+        1,
+        99,
+        99,
+        1
+      ],
+      "clock": {
+        "offset": 11,
+        "errorSeconds": 3
+      }
+    }
+  ]
+}

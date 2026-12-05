@@ -1,0 +1,25 @@
+{
+  "observations": [],
+  "requests": [
+    {
+      "id": "pier-class",
+      "at": 5,
+      "number": 81,
+      "kind": "coherent",
+      "bearing": [
+        20,
+        30
+      ],
+      "startBlock": 100,
+      "until": 40,
+      "gapMs": 12
+    },
+    {
+      "id": "pier-walk",
+      "at": 6,
+      "number": 82,
+      "kind": "mix",
+      "until": 50
+    }
+  ]
+}
